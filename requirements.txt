@@ -1,0 +1,36 @@
+# LSA Translator - Requirements
+# Compatible con Python 3.10
+
+# Deep Learning
+tensorflow==2.13.0
+keras==2.13.1
+
+# Computer Vision
+opencv-python==4.8.1.78
+mediapipe==0.10.7
+
+# Data Science
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.2
+matplotlib==3.7.3
+seaborn==0.13.0
+
+# Text-to-Speech
+pyttsx3==2.90
+gTTS==2.4.0
+
+# Django (para integración posterior)
+Django==4.2.7
+djangorestframework==3.14.0
+django-cors-headers==4.3.0
+Pillow==10.1.0
+
+# Utilidades
+python-dotenv==1.0.0
+tqdm==4.66.1
+
+# Jupyter (opcional, para experimentar)
+jupyter==1.0.0
+notebook==7.0.6
+ipywidgets==8.1.1

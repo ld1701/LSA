@@ -1,0 +1,30 @@
+{
+  "timestamp": "20251027_195151",
+  "num_classes": 19,
+  "classes": [
+    "bien",
+    "cero",
+    "chau",
+    "cinco",
+    "cuatro",
+    "diez",
+    "dos",
+    "gracias",
+    "hola",
+    "mal",
+    "no",
+    "nueve",
+    "ocho",
+    "por_favor",
+    "seis",
+    "si",
+    "siete",
+    "tres",
+    "uno"
+  ],
+  "sequence_length": 30,
+  "num_features": 162,
+  "model_architecture": "LSTM",
+  "final_accuracy": 0.9950248599052429,
+  "final_val_accuracy": 1.0
+}
